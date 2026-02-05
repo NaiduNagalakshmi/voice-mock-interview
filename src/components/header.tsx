@@ -8,46 +8,48 @@ import { ProfileContainer } from "./profile-container";
 import { ToggleContainer } from "./toggle-container";
 
 const Header = () => {
-  const { userId } = useAuth();
 
+  const { userId } = useAuth();
   return (
-    <header
-      className={cn("w-full border-b duration-150 transition-all ease-in-out")}
+    <header className={cn("w-full border-b duration-150 transition-all ease-in-out")}
+
     >
       <Container>
+
         <div className="flex items-center gap-4 w-full">
-          {/* logo section */}
+
+          {/*logo section*/}
           <LogoContainer />
 
-          {/* navigation section */}
+          {/*Navigation section*/}
           <nav className="hidden md:flex items-center gap-3">
+          
             <NavigationRoutes />
             {userId && (
-              <NavLink
-                to={"/generate"}
-                className={({ isActive }) =>
-                  cn(
-                    "text-base text-neutral-600",
-                    isActive && "text-neutral-900 font-semibold"
-                  )
-                }
-              >
+              <NavLink to={"/generate"} className={({isActive}) => cn("text-base text-neutral-600", isActive && "text-neutral-900 font-semibold")}>
+                
                 Take An Interview
               </NavLink>
+
             )}
           </nav>
 
+          {/*profile section*/}
           <div className="ml-auto flex items-center gap-6">
-            {/* profile section */}
+            {/*profile section */}
             <ProfileContainer />
 
-            {/* mobile toggle section */}
+
+            {/*mobile toggle section*/}
             <ToggleContainer />
           </div>
         </div>
+
       </Container>
+
+
     </header>
-  );
+  )
 };
 
 export default Header;
