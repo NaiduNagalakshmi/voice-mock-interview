@@ -36,6 +36,7 @@ const App = () => {
           >
 
         {/*add all the protect routes*/}
+        Route
 
         </Route>
       </Routes>

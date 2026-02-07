@@ -7,6 +7,7 @@ import { Link } from "react-router-dom";
 
 const HomePage = () => {
   return (
+    <div className="bg-[#191f36]">
     <div className="flex w-full pb-24">
       <Container>
         <div className="my-8">
@@ -14,7 +15,7 @@ const HomePage = () => {
             <span className="text-outline font-extrabold md:text-8xl">
               AI Superpower
             </span>
-            <span className="text-gray-500 font-extrabold">
+            <span className="text-[#262B40] font-extrabold">
               -A better way to
             </span>
             <br/>
@@ -67,9 +68,9 @@ const HomePage = () => {
 
         </div>
 
-      <div className="mt-32 mb-32 overflow-hidden w-full">
+      <div className="mt-32 mb-32 overflow-hidden w-full text-white">
         <div className="flex items-center gap-12 whitespace-nowrap animate-marquee-rtl">
-        <img src="/assets/img/logo/firebase.png" className="h-12 md:h-16 w-auto" />
+        <img src="/assets/img/logo/firebase.png" className="h-12 md:h-16 w-auto text-white" />
         <img src="/assets/img/logo/meet.png" className="h-12 md:h-16 w-auto" />
         <img src="/assets/img/logo/microsoft.png" className="h-12 md:h-16 w-auto" />
         <img src="/assets/img/logo/react.png" className="h-12 md:h-16 w-auto" />
@@ -88,7 +89,7 @@ const HomePage = () => {
 
 
     <div className="py-8 space-y-8 mb-2">
-      <h2 className="traking-wide text-xl text-gray-800 font-semibold">
+      <h2 className="traking-wide text-xl font-semibold text-white">
         Unleash your potential with personalized AI insights and targeted interview practice.
 
       </h2>
@@ -98,7 +99,7 @@ const HomePage = () => {
 
         </div>
         <div className="col-span-1 md:col-span-2 gap-10 max-h-96 min-h-96 w-full mt-48">
-          <p className="text-center text-muted-foreground ml-10">
+          <p className="text-center text-muted-foreground ml-10 text-white">
             Transform the way you prepare, gain cinfidence, 
             and boost your chances of landing your dream job. Let AI be your edge in today&apos;s competitive job market.
 
@@ -123,6 +124,7 @@ const HomePage = () => {
 
 
   </Container>
+</div>
 </div>
 )
 };
