@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 
 const HomePage = () => {
   return (
-    <div className="bg-[#191f36]">
+    <div className="">
     <div className="flex w-full pb-24">
       <Container>
         <div className="my-8">
@@ -89,7 +89,7 @@ const HomePage = () => {
 
 
     <div className="py-8 space-y-8 mb-2">
-      <h2 className="traking-wide text-xl font-semibold text-white">
+      <h2 className="traking-wide text-xl font-semibold text-gray-900">
         Unleash your potential with personalized AI insights and targeted interview practice.
 
       </h2>
@@ -99,7 +99,7 @@ const HomePage = () => {
 
         </div>
         <div className="col-span-1 md:col-span-2 gap-10 max-h-96 min-h-96 w-full mt-48">
-          <p className="text-center text-muted-foreground ml-10 text-white">
+          <p className="text-center text-muted-foreground ml-10 text-gray-900">
             Transform the way you prepare, gain cinfidence, 
             and boost your chances of landing your dream job. Let AI be your edge in today&apos;s competitive job market.
 
